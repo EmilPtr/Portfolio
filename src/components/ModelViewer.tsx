@@ -3,7 +3,7 @@ import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { useGLTF, Center, Environment } from '@react-three/drei';
 import * as THREE from 'three';
 
-const models = ['arm.gltf', 'bot.gltf', 'code'];
+const models = ['arm.gltf', 'bot.gltf', 'spider.gltf', 'code'];
 const CYCLE_DURATION = 8000;
 const FADE_DURATION = 1500;
 
@@ -176,7 +176,7 @@ function SceneContent({ effectsEnabled }: { effectsEnabled: boolean }) {
     return () => clearTimeout(cycleTimeout);
   }, []);
 
-  useFrame((state, delta) => {
+  useFrame((_state, delta) => {
     if (groupRef.current) {
       groupRef.current.rotation.y += delta * 0.3375;
       

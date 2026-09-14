@@ -26,7 +26,7 @@ export const projectsData: ProjectData[] = [
     technologies: ['OnShape', 'Motors', 'Power Electronics', '3D Printing', 'BLE Protocol', 'Circuit Design', 'Robotics', 'Control Systems', 'Arduino Framework', 'C++', 'State Machine', 'Walking Robotics', 'Gait Control', 'Motion Interpolation', 'Easing Functions', 'Robust Architecture'],
     githubUrl: 'https://github.com/EmilPtr/SpiderBot-MKI',
     video: 'https://drive.google.com/file/d/1Sr7uhE_uGHzpxwUtORZNtASo_lV68MyY/preview',
-    image: ''
+    image: 'https://private-user-images.githubusercontent.com/108554683/650224059-b6cd5d6d-c519-4fdc-8a9c-53c9ed440d22.JPEG?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODkxMjk5MjMsIm5iZiI6MTc4OTEyOTYyMywicGF0aCI6Ii8xMDg1NTQ2ODMvNjUwMjI0MDU5LWI2Y2Q1ZDZkLWM1MTktNGZkYy04YTljLTUzYzllZDQ0MGQyMi5KUEVHP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MDkxMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjA5MTFUMTIyNzAzWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9NTQ1ODA5NDNiNzVkNjRkMzA1MjQzNjhlYjVhNTE1YjAxODcxOWVkMDI3YTI0OWEzOWU3Yzk4MDBkOWYzNGQ2MCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGanBlZyJ9.OJWsKNp3wvsc3IkYK4MIjswfLpBjT1nv0bYj5gw2dEE'
   },
   {
     title: 'LimeArm MKI',

@@ -47,6 +47,24 @@ body {
   flex-direction: column;
 }
 
+@keyframes scroll-x {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-x {
+  animation: scroll-x 20s linear infinite;
+  display: flex;
+}
+
+.animate-scroll-x:hover {
+  animation-play-state: paused;
+}
+
 .crt-text {
   text-shadow: 
     0.5px 0 0 rgba(255, 0, 0, 0.4), 

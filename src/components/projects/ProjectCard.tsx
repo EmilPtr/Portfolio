@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import type { ProjectData } from './projectsData';
-import { ExternalLink, MonitorPlay, Code2, Image as ImageIcon } from 'lucide-react';
+import { MonitorPlay, Code2, Image as ImageIcon } from 'lucide-react';
 
 interface ProjectCardProps {
   project: ProjectData;
