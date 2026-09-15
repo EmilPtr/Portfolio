@@ -4,8 +4,8 @@ import { useGLTF, Center, Environment } from '@react-three/drei';
 import * as THREE from 'three';
 
 const models = ['arm.gltf', 'bot.gltf', 'spider.gltf', 'code'];
-const CYCLE_DURATION = 8000;
-const FADE_DURATION = 1500;
+const CYCLE_DURATION = 3000;
+const FADE_DURATION = 1000;
 
 import { Html } from '@react-three/drei';
 import BackgroundCode from './BackgroundCode';
