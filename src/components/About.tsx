@@ -9,8 +9,7 @@ export default function About() {
         
         {/* Header */}
         <header className="border-b-2 border-red-600 pb-2 mb-12 relative">
-          <h1 className={`text-4xl md:text-5xl font-bold tracking-tighter uppercase text-red-600
-            ${effectsEnabled ? 'drop-shadow-[0_0_10px_rgba(220,38,38,0.5)]' : ''}`}>
+          <h1 className={`text-4xl md:text-5xl font-bold tracking-tighter uppercase text-red-600`}>
             About_Me
           </h1>
         </header>

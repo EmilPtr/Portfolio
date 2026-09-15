@@ -40,12 +40,12 @@ export default function NavBar() {
       ${flicker ? 'opacity-90' : 'opacity-100'}
       ${jitter ? '-translate-x-[1px]' : ''}
     `}>
-      <div className="flex items-center w-full relative justify-center">
-        {/* Home Link (Far Left) */}
-        <div className="absolute left-0">
+      <div className="grid grid-cols-[1fr_auto_1fr] items-center w-full gap-2">
+        {/* Home Link (Left) */}
+        <div className="flex justify-start">
           <Link 
             to="/"
-            className={`font-mono text-sm tracking-widest uppercase text-white/80 transition-colors duration-300 hover:text-red-500 drop-shadow-[0_0_2px_rgba(255,255,255,0.4)] hover:drop-shadow-[0_0_5px_rgba(239,68,68,0.8)]
+            className={`font-mono text-sm md:text-base tracking-widest uppercase text-white/80 transition-colors duration-300 hover:text-red-500 drop-shadow-[0_0_2px_rgba(255,255,255,0.4)] hover:drop-shadow-[0_0_5px_rgba(239,68,68,0.8)]
                       relative group ${effectsEnabled ? '' : 'before:hidden after:hidden drop-shadow-none hover:drop-shadow-none'}`}
             data-text="Home"
           >
@@ -58,7 +58,7 @@ export default function NavBar() {
         </div>
 
         {/* Other Links (Center) */}
-        <ul className="flex space-x-8 md:space-x-12 font-mono text-xs md:text-sm tracking-widest uppercase">
+        <ul className="flex space-x-4 sm:space-x-8 md:space-x-12 font-mono text-xs sm:text-sm md:text-base tracking-widest uppercase justify-center">
           {['About', 'Projects', 'Contact'].map((item) => (
             <li key={item} className="relative group">
               <Link 
@@ -78,11 +78,11 @@ export default function NavBar() {
           ))}
         </ul>
 
-        {/* Toggle Effects (Far Right) */}
-        <div className="absolute right-0">
+        {/* Toggle Effects (Right) */}
+        <div className="flex justify-end opacity-0 sm:opacity-100 pointer-events-none sm:pointer-events-auto">
           <button 
             onClick={toggleEffects}
-            className="font-mono text-xs tracking-widest uppercase text-white/50 hover:text-red-500 transition-colors duration-300 flex items-center gap-2"
+            className="font-mono text-xs md:text-sm tracking-widest uppercase text-white/50 hover:text-red-500 transition-colors duration-300 flex items-center gap-2"
           >
             <span>FX</span>
             <div className={`w-6 h-3 rounded-full flex items-center p-[2px] border transition-colors ${effectsEnabled ? 'border-red-500 bg-red-950/50' : 'border-white/30'}`}>

@@ -17,7 +17,7 @@ export default function Contact() {
           Contact
         </h2>
         
-        <div className="grid gap-12">
+        <div className="grid gap-6 md:gap-12">
           {contactLinks.map((link) => (
             <a
               key={link.name}
@@ -26,28 +26,28 @@ export default function Contact() {
               rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
               className="group block relative"
             >
-              <div className="flex flex-col md:flex-row gap-6 p-8 border-2 border-red-500/50 bg-black/40 backdrop-blur-md relative overflow-hidden font-mono crt-text transition-all group-hover:border-red-500 group-hover:bg-black/60">
+              <div className="flex flex-col md:flex-row gap-4 md:gap-6 p-5 md:p-8 border-2 border-red-500/50 bg-black/40 backdrop-blur-md relative overflow-hidden font-mono crt-text transition-all group-hover:border-red-500 group-hover:bg-black/60">
                 {/* Decorative corners */}
                 <div className="absolute top-0 left-0 w-2 h-2 border-t-2 border-l-2 border-red-500" />
                 <div className="absolute top-0 right-0 w-2 h-2 border-t-2 border-r-2 border-red-500" />
                 <div className="absolute bottom-0 left-0 w-2 h-2 border-b-2 border-l-2 border-red-500" />
                 <div className="absolute bottom-0 right-0 w-2 h-2 border-b-2 border-r-2 border-red-500" />
 
-                <div className="flex-1 space-y-4">
+                <div className="flex-1 space-y-3 md:space-y-4">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs uppercase tracking-[0.3em] text-red-400 font-bold">
+                    <span className="text-[10px] md:text-xs uppercase tracking-[0.3em] text-red-400 font-bold">
                       {link.name}
                     </span>
-                    <span className="text-white/30 group-hover:text-red-500 transition-colors text-xs uppercase">
+                    <span className="text-white/30 group-hover:text-red-500 transition-colors text-[10px] md:text-xs uppercase">
                       [ ACCESS LINK ]
                     </span>
                   </div>
                   
                   <div className="space-y-2">
-                    <div className="text-2xl md:text-3xl font-bold text-white group-hover:text-red-400 transition-colors">
+                    <div className="text-base sm:text-lg md:text-3xl font-bold text-white group-hover:text-red-400 transition-colors break-all">
                       {link.value}
                     </div>
-                    <p className="text-sm text-white/60 leading-relaxed max-w-xl">
+                    <p className="text-xs md:text-sm text-white/60 leading-relaxed max-w-xl">
                       {link.description}
                     </p>
                   </div>
