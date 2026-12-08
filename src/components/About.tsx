@@ -96,6 +96,7 @@ export default function About() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             {[
               "Hack the Ridge 2025 3rd Place Overall",
+              "Hack Club Haven 2026 Game Jam 2nd Place",
               "Hack the North 2025 attendee",
               "Skills Ontario Electronics 3rd Place",
               "Fryer Math Contest distinction",

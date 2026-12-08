@@ -11,6 +11,33 @@ export interface ProjectData {
 
 export const projectsData: ProjectData[] = [
   {
+    title: 'Nuclear Baby',
+    subtitle: 'Combat Robot',
+    description: 'A full-combat robot designed and built by team Vortex Robotics for the Ontario Botbrawl Fall Season. Developed over 2 months, with mechanical design, weapon fabrication, and electronics integration.',
+    technologies: ['Onshape', 'Mechanical Design', 'Weapon Fabrication', 'Electronics Integration', '3D Printing', 'Power Electronics'],
+    githubUrl: 'https://github.com/EmilPtr/NuclearBaby',
+    video: 'https://drive.google.com/file/d/1kfnegcWBVJfdHdX2GqYWLfczgAvjoa72/preview',
+    image: 'https://github.com/user-attachments/assets/37b4d37d-de62-4f65-92b3-97ba7c20040e'
+  },
+  {
+    title: 'LimeArm MKII',
+    subtitle: '4-DOF Robotic Arm',
+    description: 'An open-source 4-DOF pick-and-place robotic arm featuring a rotary turret, gear trains, and belt-driven mechanisms. Runs custom C++ firmware on an ATmega2560, implementing 50 Hz PID control, encoder feedback, backlash compensation, and a custom binary serial protocol.',
+    technologies: ['C++', 'ATmega2560', 'Embedded Systems', 'PID Control', 'Onshape', '3D Printing', 'Serial Communication'],
+    githubUrl: 'https://github.com/EmilPtr/LimeArm-MKII',
+    video: 'https://drive.google.com/file/d/1mLz99_BF-UfyK6yFCDBrJ8JyTSNh-YJq/preview',
+    image: 'https://github.com/user-attachments/assets/f15bec8f-29da-4e9d-af7a-503198658ad9'
+  },
+  {
+    title: 'LimeArmDash',
+    subtitle: 'Robotic Arm Control Dashboard',
+    description: 'A Python-based control dashboard for LimeArm MKII featuring a live 3D visualization of target and actual arm poses. Implements URDF-based inverse kinematics, XYZ positioning, motion scripting, and real-time telemetry feedback.',
+    technologies: ['Python', 'Inverse Kinematics', 'URDF', '3D Visualization', 'Robotics', 'Serial Communication'],
+    githubUrl: 'https://github.com/EmilPtr/LimeArmDash',
+    video: 'https://drive.google.com/file/d/1mLz99_BF-UfyK6yFCDBrJ8JyTSNh-YJq/preview',
+    image: 'https://github.com/user-attachments/assets/ef0334b2-dd06-4bf4-9b83-8fcf1f65ecc3'
+  },
+  {
     title: 'Tidal Tempest',
     subtitle: 'Combat Robot',
     description: 'A 1lb plastic Antweight combat robot with a 4WD vertical spinner archetype balanced for damage and control, built by team Vortex Robotics. Won 1st place at Wreckage at The Rex in 2026.',
