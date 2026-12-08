@@ -97,6 +97,7 @@ export default function About() {
             {[
               "Hack the Ridge 2025 3rd Place Overall",
               "Hack Club Haven 2026 Game Jam 2nd Place",
+              "Carleton Capital Circuit Engineering Innovation Award",
               "Hack the North 2025 attendee",
               "Skills Ontario Electronics 3rd Place",
               "Fryer Math Contest distinction",
